@@ -3,7 +3,7 @@
 --------
 
 1. [Class / Flow diagram](http://github.com/anshulgarg19/code-beans/wiki/Sender-Service#class-/-flow-diagram)
-2. [How to use](http://gitlabweb.infoedge.com/99acres/Helix/wikis/Sender-Service#how-to-use)
+2. [How to use](http://github.com/anshulgarg19/code-beans/wiki/Sender-Service#how-to-use)
 
 
 ----------------
