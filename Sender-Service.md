@@ -80,7 +80,7 @@ helix.rabbitmq.messageListenerContainer.concurrentConsumers.notification.web=2
 ```
 --------
 
-## Class Flow diagram
+## Class / Flow diagram
 
 --------
 
