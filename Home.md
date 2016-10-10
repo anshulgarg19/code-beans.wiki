@@ -5,8 +5,16 @@
 1. [Class diagram](http://gitlabweb.infoedge.com/99acres/Helix/wikis/Sender-Service#class-diagram)
 2. [How to use](http://gitlabweb.infoedge.com/99acres/Helix/wikis/Sender-Service#how-to-use)
 
+
+----------------
+
+## Class diagram
+
 --------
 
+![rabbitmq-listener](http://gitlabweb.infoedge.com/uploads/99acres/Helix/6adb9ee98c/rabbitmq-listener.png)
+
+--------
 
 ## How to use
 
@@ -78,13 +86,3 @@ helix.rabbitmq.messageListenerContainer.concurrentConsumers.notification.web=2
 #helix.rabbitmq.messageListenerContainer.acknowledgeMode.notification = NONE
 
 ```
-
-----------------
-
-## Class diagram
-
---------
-
-![rabbitmq-listener](http://gitlabweb.infoedge.com/uploads/99acres/Helix/6adb9ee98c/rabbitmq-listener.png)
-
---------
