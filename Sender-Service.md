@@ -8,14 +8,6 @@
 
 ----------------
 
-## Class / Flow diagram
-
---------
-
-![rabbitmq-listener](http://gitlabweb.infoedge.com/uploads/99acres/Helix/6adb9ee98c/rabbitmq-listener.png)
-
---------
-
 ## How to use
 
 1. Add a config file [``` rabbitmq-listener.properties ```](http://gitlabweb.infoedge.com/99acres/Helix/blob/develop/amqp-listener/src/main/resources/rabbitmq-listener-default.properties) in classpath.
@@ -86,3 +78,12 @@ helix.rabbitmq.messageListenerContainer.concurrentConsumers.notification.web=2
 #helix.rabbitmq.messageListenerContainer.acknowledgeMode.notification = NONE
 
 ```
+--------
+
+## Class / Flow diagram
+
+--------
+
+![rabbitmq-listener](http://gitlabweb.infoedge.com/uploads/99acres/Helix/6adb9ee98c/rabbitmq-listener.png)
+
+--------
