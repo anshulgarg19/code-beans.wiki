@@ -6,6 +6,14 @@
 2. [How to use](http://github.com/anshulgarg19/code-beans/wiki/Sender-Service#how-to-use)
 
 
+
+## Class / flow diagram
+
+--------
+
+![rabbitmq-listener](http://gitlabweb.infoedge.com/uploads/99acres/Helix/6adb9ee98c/rabbitmq-listener.png)
+
+--------
 ----------------
 
 ## How to use
@@ -80,10 +88,3 @@ helix.rabbitmq.messageListenerContainer.concurrentConsumers.notification.web=2
 ```
 --------
 
-## Class / flow diagram
-
---------
-
-![rabbitmq-listener](http://gitlabweb.infoedge.com/uploads/99acres/Helix/6adb9ee98c/rabbitmq-listener.png)
-
---------
