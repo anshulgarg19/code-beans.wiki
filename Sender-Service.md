@@ -2,7 +2,7 @@
 
 --------
 
-1. [Class / Flow diagram](http://github.com/anshulgarg19/code-beans/wiki/Sender-Service#class-\-diagram)
+1. [Class / Flow diagram](http://github.com/anshulgarg19/code-beans/wiki/Sender-Service#class-\-flow-diagram)
 2. [How to use](http://github.com/anshulgarg19/code-beans/wiki/Sender-Service#how-to-use)
 
 
@@ -80,7 +80,7 @@ helix.rabbitmq.messageListenerContainer.concurrentConsumers.notification.web=2
 ```
 --------
 
-## Class / diagram
+## Class / flow diagram
 
 --------
 
